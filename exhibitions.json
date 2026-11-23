@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-09",
+  "checked": "2026-11-23",
   "scope": "Paid exhibitions at Tate Modern and Tate Britain only; free displays and commissions excluded.",
   "exhibitions": [
     {
@@ -67,6 +67,14 @@
       "url": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce"
     },
     {
+      "id": "tb-gainsborough",
+      "title": "Thomas Gainsborough",
+      "venue": "Tate Britain",
+      "start": "2027-05-20",
+      "end": "2027-10-10",
+      "url": "https://www.tate.org.uk/whats-on/tate-britain/thomas-gainsborough"
+    },
+    {
       "id": "tm-ink",
       "title": "Ink",
       "venue": "Tate Modern",
@@ -76,86 +84,6 @@
     }
   ],
   "members_hours": [
-    {
-      "date": "2026-11-14",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Britain",
-      "exhibitions": [
-        "tb-90s",
-        "tb-bellgrant"
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Britain",
-      "exhibitions": [
-        "tb-90s",
-        "tb-bellgrant"
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Britain",
-      "exhibitions": [
-        "tb-90s",
-        "tb-bellgrant"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Britain",
-      "exhibitions": [
-        "tb-90s",
-        "tb-bellgrant"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
     {
       "date": "2026-11-28",
       "start": "09:00",
@@ -262,7 +190,26 @@
       "end": "10:00",
       "venue": "Tate Modern",
       "exhibitions": [
-        "tm-frida"
+        "tm-frida",
+        "tm-light"
+      ]
+    },
+    {
+      "date": "2027-02-06",
+      "start": "09:00",
+      "end": "10:00",
+      "venue": "Tate Britain",
+      "exhibitions": [
+        "tb-bellgrant"
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "start": "09:00",
+      "end": "10:00",
+      "venue": "Tate Britain",
+      "exhibitions": [
+        "tb-bellgrant"
       ]
     },
     {
