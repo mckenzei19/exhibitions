@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "scope": "Paid exhibitions at Tate Modern and Tate Britain only; free displays and commissions excluded.",
   "exhibitions": [
     {
@@ -85,26 +85,6 @@
   ],
   "members_hours": [
     {
-      "date": "2026-12-05",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
-    {
       "date": "2026-12-12",
       "start": "09:00",
       "end": "10:00",
@@ -180,6 +160,7 @@
       "end": "10:00",
       "venue": "Tate Britain",
       "exhibitions": [
+        "tb-90s",
         "tb-bellgrant"
       ]
     },
@@ -189,6 +170,7 @@
       "end": "10:00",
       "venue": "Tate Britain",
       "exhibitions": [
+        "tb-90s",
         "tb-bellgrant"
       ]
     },
@@ -198,6 +180,7 @@
       "end": "10:00",
       "venue": "Tate Britain",
       "exhibitions": [
+        "tb-90s",
         "tb-bellgrant"
       ]
     },
@@ -207,6 +190,7 @@
       "end": "10:00",
       "venue": "Tate Britain",
       "exhibitions": [
+        "tb-90s",
         "tb-bellgrant"
       ]
     },
