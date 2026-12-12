@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-12",
   "scope": "Paid exhibitions at Tate Modern and Tate Britain only; free displays and commissions excluded.",
   "exhibitions": [
     {
@@ -81,19 +81,17 @@
       "start": "2027-04-22",
       "end": "2027-08-30",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/ink"
+    },
+    {
+      "id": "tm-baya",
+      "title": "Baya",
+      "venue": "Tate Modern",
+      "start": "2027-06-10",
+      "end": "2027-10-17",
+      "url": "https://www.tate.org.uk/whats-on/tate-modern/baya"
     }
   ],
   "members_hours": [
-    {
-      "date": "2026-12-12",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
     {
       "date": "2026-12-13",
       "start": "09:00",
