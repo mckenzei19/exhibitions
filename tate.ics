@@ -24,622 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:tm-frida-20261003@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261003T100000
-DTEND;TZID=Europe/London:20261003T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Halfway point: Frida: The Making of an Icon closes 3 Jan
-TRIGGER;VALUE=DATE-TIME:20260929T080000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261004@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261004T100000
-DTEND;TZID=Europe/London:20261004T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261010@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261010T100000
-DTEND;TZID=Europe/London:20261010T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261011@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261011T100000
-DTEND;TZID=Europe/London:20261011T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261017@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261017T100000
-DTEND;TZID=Europe/London:20261017T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261018@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261018T100000
-DTEND;TZID=Europe/London:20261018T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261024@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261024T100000
-DTEND;TZID=Europe/London:20261024T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261025@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261025T100000
-DTEND;TZID=Europe/London:20261025T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261031@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261031T100000
-DTEND;TZID=Europe/London:20261031T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261101@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261101T100000
-DTEND;TZID=Europe/London:20261101T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261107@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261107T100000
-DTEND;TZID=Europe/London:20261107T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261108@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261108T100000
-DTEND;TZID=Europe/London:20261108T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261114@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261114T100000
-DTEND;TZID=Europe/London:20261114T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261115@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261115T100000
-DTEND;TZID=Europe/London:20261115T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261121@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261121T100000
-DTEND;TZID=Europe/London:20261121T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261122@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261122T100000
-DTEND;TZID=Europe/London:20261122T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261128@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261128T100000
-DTEND;TZID=Europe/London:20261128T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261129@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261205@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261205T100000
-DTEND;TZID=Europe/London:20261205T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261206@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261212@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261212T100000
-DTEND;TZID=Europe/London:20261212T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261213@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:3 weeks left: Frida: The Making of an Icon closes 3 Jan
-TRIGGER;VALUE=DATE-TIME:20261213T090000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261219T100000
-DTEND;TZID=Europe/London:20261219T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261220T100000
-DTEND;TZID=Europe/London:20261220T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261227T100000
-DTEND;TZID=Europe/London:20261227T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270102T100000
-DTEND;TZID=Europe/London:20270102T210000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 3 Jan 2027. Last weekend.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-frida-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270103T100000
-DTEND;TZID=Europe/London:20270103T180000
-SUMMARY:Frida: The Making of an Icon (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 3 Jan 2027. Last weekend.\nhttps://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261017@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261017T100000
-DTEND;TZID=Europe/London:20261017T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Halfway point: Ana Mendieta closes 17 Jan
-TRIGGER;VALUE=DATE-TIME:20261015T080000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261018@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261018T100000
-DTEND;TZID=Europe/London:20261018T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261024@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261024T100000
-DTEND;TZID=Europe/London:20261024T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261025@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261025T100000
-DTEND;TZID=Europe/London:20261025T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261031@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261031T100000
-DTEND;TZID=Europe/London:20261031T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261101@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261101T100000
-DTEND;TZID=Europe/London:20261101T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261107@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261107T100000
-DTEND;TZID=Europe/London:20261107T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261108@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261108T100000
-DTEND;TZID=Europe/London:20261108T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261114@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261114T100000
-DTEND;TZID=Europe/London:20261114T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261115@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261115T100000
-DTEND;TZID=Europe/London:20261115T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261121@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261121T100000
-DTEND;TZID=Europe/London:20261121T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261122@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261122T100000
-DTEND;TZID=Europe/London:20261122T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261128@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261128T100000
-DTEND;TZID=Europe/London:20261128T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261129@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261205@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261205T100000
-DTEND;TZID=Europe/London:20261205T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261206@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261212@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261212T100000
-DTEND;TZID=Europe/London:20261212T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261213@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261219T100000
-DTEND;TZID=Europe/London:20261219T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261220T100000
-DTEND;TZID=Europe/London:20261220T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20261227T100000
-DTEND;TZID=Europe/London:20261227T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:3 weeks left: Ana Mendieta closes 17 Jan
-TRIGGER;VALUE=DATE-TIME:20261227T090000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270102T100000
-DTEND;TZID=Europe/London:20270102T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270103T100000
-DTEND;TZID=Europe/London:20270103T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270109T100000
-DTEND;TZID=Europe/London:20270109T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270110T100000
-DTEND;TZID=Europe/London:20270110T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270116@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270116T100000
-DTEND;TZID=Europe/London:20270116T210000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-21:00. Closes Sun 17 Jan 2027. Last weekend.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-mendieta-20270117@exhibition-countdown
-DTSTAMP:20261221T183356Z
-DTSTART;TZID=Europe/London:20270117T100000
-DTEND;TZID=Europe/London:20270117T180000
-SUMMARY:Ana Mendieta (Tate Modern)
-LOCATION:Tate Modern\, Bankside\, London SE1 9TG
-DESCRIPTION:Open 10:00-18:00. Closes Sun 17 Jan 2027. Last weekend.\nhttps://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tb-90s-20261212@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261212T180000
 SUMMARY:The 90s (Tate Britain)
@@ -655,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20261213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261213T100000
 DTEND;TZID=Europe/London:20261213T180000
 SUMMARY:The 90s (Tate Britain)
@@ -666,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T180000
 SUMMARY:The 90s (Tate Britain)
@@ -677,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T180000
 SUMMARY:The 90s (Tate Britain)
@@ -688,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261227T100000
 DTEND;TZID=Europe/London:20261227T180000
 SUMMARY:The 90s (Tate Britain)
@@ -699,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270102T100000
 DTEND;TZID=Europe/London:20270102T180000
 SUMMARY:The 90s (Tate Britain)
@@ -710,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270103T100000
 DTEND;TZID=Europe/London:20270103T180000
 SUMMARY:The 90s (Tate Britain)
@@ -721,7 +107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270109T100000
 DTEND;TZID=Europe/London:20270109T180000
 SUMMARY:The 90s (Tate Britain)
@@ -732,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270110T100000
 DTEND;TZID=Europe/London:20270110T180000
 SUMMARY:The 90s (Tate Britain)
@@ -743,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270116@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270116T100000
 DTEND;TZID=Europe/London:20270116T180000
 SUMMARY:The 90s (Tate Britain)
@@ -754,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270117@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270117T100000
 DTEND;TZID=Europe/London:20270117T180000
 SUMMARY:The 90s (Tate Britain)
@@ -765,7 +151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270123@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T180000
 SUMMARY:The 90s (Tate Britain)
@@ -776,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270124@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270124T100000
 DTEND;TZID=Europe/London:20270124T180000
 SUMMARY:The 90s (Tate Britain)
@@ -792,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270130@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T180000
 SUMMARY:The 90s (Tate Britain)
@@ -803,7 +189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270131@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270131T100000
 DTEND;TZID=Europe/London:20270131T180000
 SUMMARY:The 90s (Tate Britain)
@@ -814,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270206T100000
 DTEND;TZID=Europe/London:20270206T180000
 SUMMARY:The 90s (Tate Britain)
@@ -825,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270207@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270207T100000
 DTEND;TZID=Europe/London:20270207T180000
 SUMMARY:The 90s (Tate Britain)
@@ -836,7 +222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270213T100000
 DTEND;TZID=Europe/London:20270213T180000
 SUMMARY:The 90s (Tate Britain)
@@ -847,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-90s-20270214@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270214T100000
 DTEND;TZID=Europe/London:20270214T180000
 SUMMARY:The 90s (Tate Britain)
@@ -858,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -874,7 +260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -885,7 +271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261227T100000
 DTEND;TZID=Europe/London:20261227T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -896,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270102T100000
 DTEND;TZID=Europe/London:20270102T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -907,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270103T100000
 DTEND;TZID=Europe/London:20270103T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -918,7 +304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270109T100000
 DTEND;TZID=Europe/London:20270109T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -929,7 +315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270110T100000
 DTEND;TZID=Europe/London:20270110T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -940,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270116@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270116T100000
 DTEND;TZID=Europe/London:20270116T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -951,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270117@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270117T100000
 DTEND;TZID=Europe/London:20270117T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -962,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270123@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -973,7 +359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270124@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270124T100000
 DTEND;TZID=Europe/London:20270124T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -984,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270130@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -995,7 +381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270131@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270131T100000
 DTEND;TZID=Europe/London:20270131T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1011,7 +397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270206T100000
 DTEND;TZID=Europe/London:20270206T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1022,7 +408,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270207@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270207T100000
 DTEND;TZID=Europe/London:20270207T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1033,7 +419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270213T100000
 DTEND;TZID=Europe/London:20270213T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1044,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270214@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270214T100000
 DTEND;TZID=Europe/London:20270214T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1055,7 +441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270220T100000
 DTEND;TZID=Europe/London:20270220T210000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1066,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-light-20270221@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270221T100000
 DTEND;TZID=Europe/London:20270221T180000
 SUMMARY:Light and Magic: The Birth of Art Photography (Tate Modern)
@@ -1077,7 +463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270130@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1093,7 +479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270131@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270131T100000
 DTEND;TZID=Europe/London:20270131T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1104,7 +490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270206T100000
 DTEND;TZID=Europe/London:20270206T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1115,7 +501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270207@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270207T100000
 DTEND;TZID=Europe/London:20270207T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1126,7 +512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270213T100000
 DTEND;TZID=Europe/London:20270213T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1137,7 +523,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270214@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270214T100000
 DTEND;TZID=Europe/London:20270214T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1148,7 +534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270220T100000
 DTEND;TZID=Europe/London:20270220T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1159,7 +545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270221@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270221T100000
 DTEND;TZID=Europe/London:20270221T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1170,7 +556,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270227T100000
 DTEND;TZID=Europe/London:20270227T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1181,7 +567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270228@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270228T100000
 DTEND;TZID=Europe/London:20270228T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1192,7 +578,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270306@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270306T100000
 DTEND;TZID=Europe/London:20270306T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1203,7 +589,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270307@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270307T100000
 DTEND;TZID=Europe/London:20270307T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1214,7 +600,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270313@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270313T100000
 DTEND;TZID=Europe/London:20270313T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1225,7 +611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270314@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270314T100000
 DTEND;TZID=Europe/London:20270314T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1236,7 +622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270320@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270320T100000
 DTEND;TZID=Europe/London:20270320T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1247,7 +633,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270321@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270321T100000
 DTEND;TZID=Europe/London:20270321T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1263,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270327@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270327T100000
 DTEND;TZID=Europe/London:20270327T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1274,7 +660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270328@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270328T100000
 DTEND;TZID=Europe/London:20270328T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1285,7 +671,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270403@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270403T100000
 DTEND;TZID=Europe/London:20270403T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1296,7 +682,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270404@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270404T100000
 DTEND;TZID=Europe/London:20270404T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1307,7 +693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270410@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270410T100000
 DTEND;TZID=Europe/London:20270410T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1318,7 +704,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-bellgrant-20270411@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270411T100000
 DTEND;TZID=Europe/London:20270411T180000
 SUMMARY:Vanessa Bell & Duncan Grant (Tate Britain)
@@ -1329,7 +715,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261121@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261121T100000
 DTEND;TZID=Europe/London:20261121T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1345,7 +731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261122@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261122T100000
 DTEND;TZID=Europe/London:20261122T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1356,7 +742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261128@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20261128T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1367,7 +753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261129@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1378,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261205@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261205T100000
 DTEND;TZID=Europe/London:20261205T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1389,7 +775,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261206T100000
 DTEND;TZID=Europe/London:20261206T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1400,7 +786,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261212@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261212T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1411,7 +797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261213T100000
 DTEND;TZID=Europe/London:20261213T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1422,7 +808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1433,7 +819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1444,7 +830,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261227T100000
 DTEND;TZID=Europe/London:20261227T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1455,7 +841,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270102T100000
 DTEND;TZID=Europe/London:20270102T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1466,7 +852,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270103T100000
 DTEND;TZID=Europe/London:20270103T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1477,7 +863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270109T100000
 DTEND;TZID=Europe/London:20270109T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1488,7 +874,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270110T100000
 DTEND;TZID=Europe/London:20270110T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1499,7 +885,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270116@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270116T100000
 DTEND;TZID=Europe/London:20270116T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1510,7 +896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270117@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270117T100000
 DTEND;TZID=Europe/London:20270117T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1521,7 +907,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270123@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1532,7 +918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270124@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270124T100000
 DTEND;TZID=Europe/London:20270124T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1543,7 +929,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270130@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1554,7 +940,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270131@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270131T100000
 DTEND;TZID=Europe/London:20270131T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1565,7 +951,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270206T100000
 DTEND;TZID=Europe/London:20270206T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1576,7 +962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270207@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270207T100000
 DTEND;TZID=Europe/London:20270207T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1587,7 +973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270213T100000
 DTEND;TZID=Europe/London:20270213T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1598,7 +984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270214@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270214T100000
 DTEND;TZID=Europe/London:20270214T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1609,7 +995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270220T100000
 DTEND;TZID=Europe/London:20270220T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1620,7 +1006,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270221@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270221T100000
 DTEND;TZID=Europe/London:20270221T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1631,7 +1017,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270227T100000
 DTEND;TZID=Europe/London:20270227T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1642,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270228@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270228T100000
 DTEND;TZID=Europe/London:20270228T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1653,7 +1039,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270306@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270306T100000
 DTEND;TZID=Europe/London:20270306T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1664,7 +1050,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270307@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270307T100000
 DTEND;TZID=Europe/London:20270307T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1675,7 +1061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270313@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270313T100000
 DTEND;TZID=Europe/London:20270313T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1686,7 +1072,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270314@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270314T100000
 DTEND;TZID=Europe/London:20270314T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1697,7 +1083,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270320@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270320T100000
 DTEND;TZID=Europe/London:20270320T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1708,7 +1094,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270321@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270321T100000
 DTEND;TZID=Europe/London:20270321T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1719,7 +1105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270327@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270327T100000
 DTEND;TZID=Europe/London:20270327T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1730,7 +1116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270328@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270328T100000
 DTEND;TZID=Europe/London:20270328T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1741,7 +1127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270403@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270403T100000
 DTEND;TZID=Europe/London:20270403T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1752,7 +1138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270404@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270404T100000
 DTEND;TZID=Europe/London:20270404T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1763,7 +1149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270410@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270410T100000
 DTEND;TZID=Europe/London:20270410T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1774,7 +1160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270411@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270411T100000
 DTEND;TZID=Europe/London:20270411T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1785,7 +1171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270417@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270417T100000
 DTEND;TZID=Europe/London:20270417T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1801,7 +1187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270418@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270418T100000
 DTEND;TZID=Europe/London:20270418T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1812,7 +1198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270424@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270424T100000
 DTEND;TZID=Europe/London:20270424T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1823,7 +1209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270425@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270425T100000
 DTEND;TZID=Europe/London:20270425T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1834,7 +1220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270501@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270501T100000
 DTEND;TZID=Europe/London:20270501T210000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1845,7 +1231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-leparc-20270502@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270502T100000
 DTEND;TZID=Europe/London:20270502T180000
 SUMMARY:Julio Le Parc: Light. Colour. Action. (Tate Modern)
@@ -1856,7 +1242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270501@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270501T100000
 DTEND;TZID=Europe/London:20270501T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1872,7 +1258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270502@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270502T100000
 DTEND;TZID=Europe/London:20270502T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1883,7 +1269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270508@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270508T100000
 DTEND;TZID=Europe/London:20270508T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1894,7 +1280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270509@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270509T100000
 DTEND;TZID=Europe/London:20270509T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1905,7 +1291,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270515@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270515T100000
 DTEND;TZID=Europe/London:20270515T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1916,7 +1302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270516@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270516T100000
 DTEND;TZID=Europe/London:20270516T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1927,7 +1313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270522@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270522T100000
 DTEND;TZID=Europe/London:20270522T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1938,7 +1324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270523@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270523T100000
 DTEND;TZID=Europe/London:20270523T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1949,7 +1335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270529@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270529T100000
 DTEND;TZID=Europe/London:20270529T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1960,7 +1346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270530@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270530T100000
 DTEND;TZID=Europe/London:20270530T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1971,7 +1357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270605@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270605T100000
 DTEND;TZID=Europe/London:20270605T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1982,7 +1368,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270606@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270606T100000
 DTEND;TZID=Europe/London:20270606T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -1998,7 +1384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270612@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270612T100000
 DTEND;TZID=Europe/London:20270612T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2009,7 +1395,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270613@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270613T100000
 DTEND;TZID=Europe/London:20270613T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2020,7 +1406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270619@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270619T100000
 DTEND;TZID=Europe/London:20270619T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2031,7 +1417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270620@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270620T100000
 DTEND;TZID=Europe/London:20270620T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2042,7 +1428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270626@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270626T100000
 DTEND;TZID=Europe/London:20270626T210000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2053,7 +1439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-monet-20270627@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270627T100000
 DTEND;TZID=Europe/London:20270627T180000
 SUMMARY:Monet: Painting Time (Tate Modern)
@@ -2064,7 +1450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270612@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270612T100000
 DTEND;TZID=Europe/London:20270612T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2080,7 +1466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270613@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270613T100000
 DTEND;TZID=Europe/London:20270613T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2091,7 +1477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270619@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270619T100000
 DTEND;TZID=Europe/London:20270619T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2102,7 +1488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270620@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270620T100000
 DTEND;TZID=Europe/London:20270620T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2113,7 +1499,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270626@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270626T100000
 DTEND;TZID=Europe/London:20270626T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2124,7 +1510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270627@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270627T100000
 DTEND;TZID=Europe/London:20270627T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2135,7 +1521,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270703@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270703T100000
 DTEND;TZID=Europe/London:20270703T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2146,7 +1532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270704@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270704T100000
 DTEND;TZID=Europe/London:20270704T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2157,7 +1543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270710@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270710T100000
 DTEND;TZID=Europe/London:20270710T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2168,7 +1554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270711@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270711T100000
 DTEND;TZID=Europe/London:20270711T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2179,7 +1565,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270717@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270717T100000
 DTEND;TZID=Europe/London:20270717T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2190,7 +1576,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270718@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270718T100000
 DTEND;TZID=Europe/London:20270718T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2201,7 +1587,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270724@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270724T100000
 DTEND;TZID=Europe/London:20270724T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2212,7 +1598,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270725@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270725T100000
 DTEND;TZID=Europe/London:20270725T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2223,7 +1609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270731@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270731T100000
 DTEND;TZID=Europe/London:20270731T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2234,7 +1620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270801@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270801T100000
 DTEND;TZID=Europe/London:20270801T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2250,7 +1636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270807@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270807T100000
 DTEND;TZID=Europe/London:20270807T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2261,7 +1647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270808@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270808T100000
 DTEND;TZID=Europe/London:20270808T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2272,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270814@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270814T100000
 DTEND;TZID=Europe/London:20270814T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2283,7 +1669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270815@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270815T100000
 DTEND;TZID=Europe/London:20270815T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2294,7 +1680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270821@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270821T100000
 DTEND;TZID=Europe/London:20270821T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2305,7 +1691,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-boyce-20270822@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270822T100000
 DTEND;TZID=Europe/London:20270822T180000
 SUMMARY:Sonia Boyce (Tate Britain)
@@ -2316,7 +1702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270731@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270731T100000
 DTEND;TZID=Europe/London:20270731T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2332,7 +1718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270801@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270801T100000
 DTEND;TZID=Europe/London:20270801T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2343,7 +1729,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270807@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270807T100000
 DTEND;TZID=Europe/London:20270807T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2354,7 +1740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270808@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270808T100000
 DTEND;TZID=Europe/London:20270808T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2365,7 +1751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270814@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270814T100000
 DTEND;TZID=Europe/London:20270814T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2376,7 +1762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270815@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270815T100000
 DTEND;TZID=Europe/London:20270815T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2387,7 +1773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270821@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270821T100000
 DTEND;TZID=Europe/London:20270821T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2398,7 +1784,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270822@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270822T100000
 DTEND;TZID=Europe/London:20270822T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2409,7 +1795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270828@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270828T100000
 DTEND;TZID=Europe/London:20270828T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2420,7 +1806,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270829@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270829T100000
 DTEND;TZID=Europe/London:20270829T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2431,7 +1817,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270904@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270904T100000
 DTEND;TZID=Europe/London:20270904T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2442,7 +1828,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270905@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270905T100000
 DTEND;TZID=Europe/London:20270905T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2453,7 +1839,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270911@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270911T100000
 DTEND;TZID=Europe/London:20270911T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2464,7 +1850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270912@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270912T100000
 DTEND;TZID=Europe/London:20270912T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2475,7 +1861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270918@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270918T100000
 DTEND;TZID=Europe/London:20270918T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2486,7 +1872,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270919@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270919T100000
 DTEND;TZID=Europe/London:20270919T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2502,7 +1888,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270925@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270925T100000
 DTEND;TZID=Europe/London:20270925T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2513,7 +1899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20270926@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270926T100000
 DTEND;TZID=Europe/London:20270926T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2524,7 +1910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20271002@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271002T100000
 DTEND;TZID=Europe/London:20271002T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2535,7 +1921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20271003@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271003T100000
 DTEND;TZID=Europe/London:20271003T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2546,7 +1932,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20271009@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271009T100000
 DTEND;TZID=Europe/London:20271009T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2557,7 +1943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tb-gainsborough-20271010@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271010T100000
 DTEND;TZID=Europe/London:20271010T180000
 SUMMARY:Thomas Gainsborough (Tate Britain)
@@ -2568,7 +1954,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270626@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270626T100000
 DTEND;TZID=Europe/London:20270626T210000
 SUMMARY:Ink (Tate Modern)
@@ -2584,7 +1970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270627@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270627T100000
 DTEND;TZID=Europe/London:20270627T180000
 SUMMARY:Ink (Tate Modern)
@@ -2595,7 +1981,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270703@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270703T100000
 DTEND;TZID=Europe/London:20270703T210000
 SUMMARY:Ink (Tate Modern)
@@ -2606,7 +1992,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270704@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270704T100000
 DTEND;TZID=Europe/London:20270704T180000
 SUMMARY:Ink (Tate Modern)
@@ -2617,7 +2003,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270710@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270710T100000
 DTEND;TZID=Europe/London:20270710T210000
 SUMMARY:Ink (Tate Modern)
@@ -2628,7 +2014,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270711@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270711T100000
 DTEND;TZID=Europe/London:20270711T180000
 SUMMARY:Ink (Tate Modern)
@@ -2639,7 +2025,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270717@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270717T100000
 DTEND;TZID=Europe/London:20270717T210000
 SUMMARY:Ink (Tate Modern)
@@ -2650,7 +2036,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270718@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270718T100000
 DTEND;TZID=Europe/London:20270718T180000
 SUMMARY:Ink (Tate Modern)
@@ -2661,7 +2047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270724@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270724T100000
 DTEND;TZID=Europe/London:20270724T210000
 SUMMARY:Ink (Tate Modern)
@@ -2672,7 +2058,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270725@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270725T100000
 DTEND;TZID=Europe/London:20270725T180000
 SUMMARY:Ink (Tate Modern)
@@ -2683,7 +2069,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270731@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270731T100000
 DTEND;TZID=Europe/London:20270731T210000
 SUMMARY:Ink (Tate Modern)
@@ -2694,7 +2080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270801@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270801T100000
 DTEND;TZID=Europe/London:20270801T180000
 SUMMARY:Ink (Tate Modern)
@@ -2705,7 +2091,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270807@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270807T100000
 DTEND;TZID=Europe/London:20270807T210000
 SUMMARY:Ink (Tate Modern)
@@ -2716,7 +2102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270808@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270808T100000
 DTEND;TZID=Europe/London:20270808T180000
 SUMMARY:Ink (Tate Modern)
@@ -2727,7 +2113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270814@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270814T100000
 DTEND;TZID=Europe/London:20270814T210000
 SUMMARY:Ink (Tate Modern)
@@ -2743,7 +2129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270815@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270815T100000
 DTEND;TZID=Europe/London:20270815T180000
 SUMMARY:Ink (Tate Modern)
@@ -2754,7 +2140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270821@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270821T100000
 DTEND;TZID=Europe/London:20270821T210000
 SUMMARY:Ink (Tate Modern)
@@ -2765,7 +2151,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270822@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270822T100000
 DTEND;TZID=Europe/London:20270822T180000
 SUMMARY:Ink (Tate Modern)
@@ -2776,7 +2162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270828@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270828T100000
 DTEND;TZID=Europe/London:20270828T210000
 SUMMARY:Ink (Tate Modern)
@@ -2787,7 +2173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ink-20270829@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270829T100000
 DTEND;TZID=Europe/London:20270829T180000
 SUMMARY:Ink (Tate Modern)
@@ -2798,7 +2184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270814@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270814T100000
 DTEND;TZID=Europe/London:20270814T210000
 SUMMARY:Baya (Tate Modern)
@@ -2814,7 +2200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270815@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270815T100000
 DTEND;TZID=Europe/London:20270815T180000
 SUMMARY:Baya (Tate Modern)
@@ -2825,7 +2211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270821@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270821T100000
 DTEND;TZID=Europe/London:20270821T210000
 SUMMARY:Baya (Tate Modern)
@@ -2836,7 +2222,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270822@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270822T100000
 DTEND;TZID=Europe/London:20270822T180000
 SUMMARY:Baya (Tate Modern)
@@ -2847,7 +2233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270828@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270828T100000
 DTEND;TZID=Europe/London:20270828T210000
 SUMMARY:Baya (Tate Modern)
@@ -2858,7 +2244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270829@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270829T100000
 DTEND;TZID=Europe/London:20270829T180000
 SUMMARY:Baya (Tate Modern)
@@ -2869,7 +2255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270904@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270904T100000
 DTEND;TZID=Europe/London:20270904T210000
 SUMMARY:Baya (Tate Modern)
@@ -2880,7 +2266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270905@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270905T100000
 DTEND;TZID=Europe/London:20270905T180000
 SUMMARY:Baya (Tate Modern)
@@ -2891,7 +2277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270911@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270911T100000
 DTEND;TZID=Europe/London:20270911T210000
 SUMMARY:Baya (Tate Modern)
@@ -2902,7 +2288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270912@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270912T100000
 DTEND;TZID=Europe/London:20270912T180000
 SUMMARY:Baya (Tate Modern)
@@ -2913,7 +2299,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270918@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270918T100000
 DTEND;TZID=Europe/London:20270918T210000
 SUMMARY:Baya (Tate Modern)
@@ -2924,7 +2310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270919@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270919T100000
 DTEND;TZID=Europe/London:20270919T180000
 SUMMARY:Baya (Tate Modern)
@@ -2935,7 +2321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270925@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270925T100000
 DTEND;TZID=Europe/London:20270925T210000
 SUMMARY:Baya (Tate Modern)
@@ -2946,7 +2332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20270926@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270926T100000
 DTEND;TZID=Europe/London:20270926T180000
 SUMMARY:Baya (Tate Modern)
@@ -2962,7 +2348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271002@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271002T100000
 DTEND;TZID=Europe/London:20271002T210000
 SUMMARY:Baya (Tate Modern)
@@ -2973,7 +2359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271003@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271003T100000
 DTEND;TZID=Europe/London:20271003T180000
 SUMMARY:Baya (Tate Modern)
@@ -2984,7 +2370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271009@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271009T100000
 DTEND;TZID=Europe/London:20271009T210000
 SUMMARY:Baya (Tate Modern)
@@ -2995,7 +2381,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271010@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271010T100000
 DTEND;TZID=Europe/London:20271010T180000
 SUMMARY:Baya (Tate Modern)
@@ -3006,7 +2392,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271016@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271016T100000
 DTEND;TZID=Europe/London:20271016T210000
 SUMMARY:Baya (Tate Modern)
@@ -3017,7 +2403,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-baya-20271017@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20271017T100000
 DTEND;TZID=Europe/London:20271017T180000
 SUMMARY:Baya (Tate Modern)
@@ -3028,7 +2414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260829@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260829T100000
 DTEND;TZID=Europe/London:20260829T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3044,7 +2430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260830@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260830T100000
 DTEND;TZID=Europe/London:20260830T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3055,7 +2441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260905@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260905T100000
 DTEND;TZID=Europe/London:20260905T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3066,7 +2452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260906@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260906T100000
 DTEND;TZID=Europe/London:20260906T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3077,7 +2463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260912@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260912T100000
 DTEND;TZID=Europe/London:20260912T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3088,7 +2474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260913@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260913T100000
 DTEND;TZID=Europe/London:20260913T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3099,7 +2485,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260919@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260919T100000
 DTEND;TZID=Europe/London:20260919T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3110,7 +2496,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260920@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260920T100000
 DTEND;TZID=Europe/London:20260920T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3121,7 +2507,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260926@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260926T100000
 DTEND;TZID=Europe/London:20260926T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3132,7 +2518,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20260927@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20260927T100000
 DTEND;TZID=Europe/London:20260927T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3143,7 +2529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261003@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261003T100000
 DTEND;TZID=Europe/London:20261003T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3154,7 +2540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261004@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261004T100000
 DTEND;TZID=Europe/London:20261004T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3165,7 +2551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261010@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261010T100000
 DTEND;TZID=Europe/London:20261010T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3176,7 +2562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261011@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261011T100000
 DTEND;TZID=Europe/London:20261011T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3187,7 +2573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261017@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261017T100000
 DTEND;TZID=Europe/London:20261017T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3198,7 +2584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261018@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261018T100000
 DTEND;TZID=Europe/London:20261018T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3209,7 +2595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261024@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261024T100000
 DTEND;TZID=Europe/London:20261024T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3220,7 +2606,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261025@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261025T100000
 DTEND;TZID=Europe/London:20261025T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3231,7 +2617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261031@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261031T100000
 DTEND;TZID=Europe/London:20261031T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3242,7 +2628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261101@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261101T100000
 DTEND;TZID=Europe/London:20261101T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3253,7 +2639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261107@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261107T100000
 DTEND;TZID=Europe/London:20261107T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3264,7 +2650,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261108@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261108T100000
 DTEND;TZID=Europe/London:20261108T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3275,7 +2661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261114@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261114T100000
 DTEND;TZID=Europe/London:20261114T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3286,7 +2672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261115@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261115T100000
 DTEND;TZID=Europe/London:20261115T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3297,7 +2683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261121@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261121T100000
 DTEND;TZID=Europe/London:20261121T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3308,7 +2694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261122@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261122T100000
 DTEND;TZID=Europe/London:20261122T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3319,7 +2705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261128@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261128T100000
 DTEND;TZID=Europe/London:20261128T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3330,7 +2716,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261129@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3341,7 +2727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261205@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261205T100000
 DTEND;TZID=Europe/London:20261205T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3352,7 +2738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261206T100000
 DTEND;TZID=Europe/London:20261206T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3363,7 +2749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261212@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261212T100000
 DTEND;TZID=Europe/London:20261212T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3374,7 +2760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261213T100000
 DTEND;TZID=Europe/London:20261213T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3385,7 +2771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261219@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261219T100000
 DTEND;TZID=Europe/London:20261219T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3396,7 +2782,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261220@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3412,7 +2798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261227T100000
 DTEND;TZID=Europe/London:20261227T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3423,7 +2809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270102T100000
 DTEND;TZID=Europe/London:20270102T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3434,7 +2820,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270103T100000
 DTEND;TZID=Europe/London:20270103T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3445,7 +2831,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270109T100000
 DTEND;TZID=Europe/London:20270109T220000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3456,7 +2842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:add-z3mwrk1apuvfeg881g9j-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270110T100000
 DTEND;TZID=Europe/London:20270110T180000
 SUMMARY:The Music is Black: A British Story (V&A East)
@@ -3467,77 +2853,77 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20261227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20261227T090000
 DTEND;TZID=Europe/London:20261227T100000
-SUMMARY:Members Hours: Frida: The Making of an Icon + Light and Magic: The Birth of Art Photography
+SUMMARY:Members Hours: Light and Magic: The Birth of Art Photography
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270102@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270102T090000
 DTEND;TZID=Europe/London:20270102T100000
-SUMMARY:Members Hours: Frida: The Making of an Icon + Light and Magic: The Birth of Art Photography
+SUMMARY:Members Hours: Light and Magic: The Birth of Art Photography
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270103@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270103T090000
 DTEND;TZID=Europe/London:20270103T100000
-SUMMARY:Members Hours: Frida: The Making of an Icon + Light and Magic: The Birth of Art Photography
+SUMMARY:Members Hours: Light and Magic: The Birth of Art Photography
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270109@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270109T090000
 DTEND;TZID=Europe/London:20270109T100000
-SUMMARY:Members Hours: Ana Mendieta + Julio Le Parc: Light. Colour. Action.
+SUMMARY:Members Hours: Julio Le Parc: Light. Colour. Action.
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270110@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270110T090000
 DTEND;TZID=Europe/London:20270110T100000
-SUMMARY:Members Hours: Ana Mendieta + Julio Le Parc: Light. Colour. Action.
+SUMMARY:Members Hours: Julio Le Parc: Light. Colour. Action.
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270116@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270116T090000
 DTEND;TZID=Europe/London:20270116T100000
-SUMMARY:Members Hours: Ana Mendieta + Julio Le Parc: Light. Colour. Action.
+SUMMARY:Members Hours: Julio Le Parc: Light. Colour. Action.
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270117@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270117T090000
 DTEND;TZID=Europe/London:20270117T100000
-SUMMARY:Members Hours: Ana Mendieta + Julio Le Parc: Light. Colour. Action.
+SUMMARY:Members Hours: Julio Le Parc: Light. Colour. Action.
 LOCATION:Tate Modern\, Bankside\, London SE1 9TG
 DESCRIPTION:Members only. No booking - bring your card.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270206@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270206T090000
 DTEND;TZID=Europe/London:20270206T100000
 SUMMARY:Members Hours: The 90s + Vanessa Bell & Duncan Grant
@@ -3547,7 +2933,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270207@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270207T090000
 DTEND;TZID=Europe/London:20270207T100000
 SUMMARY:Members Hours: The 90s + Vanessa Bell & Duncan Grant
@@ -3557,7 +2943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270213@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270213T090000
 DTEND;TZID=Europe/London:20270213T100000
 SUMMARY:Members Hours: The 90s + Vanessa Bell & Duncan Grant
@@ -3567,7 +2953,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270214@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270214T090000
 DTEND;TZID=Europe/London:20270214T100000
 SUMMARY:Members Hours: The 90s + Vanessa Bell & Duncan Grant
@@ -3577,7 +2963,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270227@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270227T090000
 DTEND;TZID=Europe/London:20270227T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3587,7 +2973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270228@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270228T090000
 DTEND;TZID=Europe/London:20270228T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3597,7 +2983,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270306@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270306T090000
 DTEND;TZID=Europe/London:20270306T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3607,7 +2993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270307@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270307T090000
 DTEND;TZID=Europe/London:20270307T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3617,7 +3003,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270313@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270313T090000
 DTEND;TZID=Europe/London:20270313T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3627,7 +3013,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270314@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270314T090000
 DTEND;TZID=Europe/London:20270314T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3637,7 +3023,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270320@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270320T090000
 DTEND;TZID=Europe/London:20270320T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3647,7 +3033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270321@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270321T090000
 DTEND;TZID=Europe/London:20270321T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3657,7 +3043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270327@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270327T090000
 DTEND;TZID=Europe/London:20270327T100000
 SUMMARY:Members Hours: Sonia Boyce
@@ -3667,7 +3053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270327@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270327T090000
 DTEND;TZID=Europe/London:20270327T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3677,7 +3063,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-britain-20270328@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270328T090000
 DTEND;TZID=Europe/London:20270328T100000
 SUMMARY:Members Hours: Sonia Boyce
@@ -3687,7 +3073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270328@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270328T090000
 DTEND;TZID=Europe/London:20270328T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3697,7 +3083,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270403@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270403T090000
 DTEND;TZID=Europe/London:20270403T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3707,7 +3093,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270404@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270404T090000
 DTEND;TZID=Europe/London:20270404T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3717,7 +3103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270410@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270410T090000
 DTEND;TZID=Europe/London:20270410T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3727,7 +3113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270411@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270411T090000
 DTEND;TZID=Europe/London:20270411T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3737,7 +3123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270417@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270417T090000
 DTEND;TZID=Europe/London:20270417T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3747,7 +3133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270418@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270418T090000
 DTEND;TZID=Europe/London:20270418T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3757,7 +3143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270424@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270424T090000
 DTEND;TZID=Europe/London:20270424T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3767,7 +3153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270425@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270425T090000
 DTEND;TZID=Europe/London:20270425T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3777,7 +3163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270501@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270501T090000
 DTEND;TZID=Europe/London:20270501T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3787,7 +3173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270502@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270502T090000
 DTEND;TZID=Europe/London:20270502T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3797,7 +3183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270508@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270508T090000
 DTEND;TZID=Europe/London:20270508T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3807,7 +3193,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270509@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270509T090000
 DTEND;TZID=Europe/London:20270509T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3817,7 +3203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270515@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270515T090000
 DTEND;TZID=Europe/London:20270515T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3827,7 +3213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270516@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270516T090000
 DTEND;TZID=Europe/London:20270516T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3837,7 +3223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270522@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270522T090000
 DTEND;TZID=Europe/London:20270522T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3847,7 +3233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270523@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270523T090000
 DTEND;TZID=Europe/London:20270523T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3857,7 +3243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270529@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270529T090000
 DTEND;TZID=Europe/London:20270529T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3867,7 +3253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270530@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270530T090000
 DTEND;TZID=Europe/London:20270530T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3877,7 +3263,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270605@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270605T090000
 DTEND;TZID=Europe/London:20270605T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3887,7 +3273,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270606@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270606T090000
 DTEND;TZID=Europe/London:20270606T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3897,7 +3283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270612@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270612T090000
 DTEND;TZID=Europe/London:20270612T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3907,7 +3293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270613@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270613T090000
 DTEND;TZID=Europe/London:20270613T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3917,7 +3303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270619@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270619T090000
 DTEND;TZID=Europe/London:20270619T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3927,7 +3313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270620@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270620T090000
 DTEND;TZID=Europe/London:20270620T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3937,7 +3323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270626@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270626T090000
 DTEND;TZID=Europe/London:20270626T100000
 SUMMARY:Members Hours: Monet: Painting Time
@@ -3947,7 +3333,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mh-modern-20270627@exhibition-countdown
-DTSTAMP:20261221T183356Z
+DTSTAMP:20261221T190448Z
 DTSTART;TZID=Europe/London:20270627T090000
 DTEND;TZID=Europe/London:20270627T100000
 SUMMARY:Members Hours: Monet: Painting Time

@@ -5,6 +5,8 @@ Each exhibition: a timed event on every Saturday and Sunday in the second half o
 (halfway day to closing day), using venue_hours from exhibitions.json and skipping closed_dates.
 Alerts at 09:00 on the halfway day and 21 days before closing. Each Members Hours session: a timed event.
 Times are written in Europe/London so BST is handled.
+Exhibitions listed in seen.json (ticked "seen" on the tracker page) are left out, as are Members Hours
+sessions whose exhibitions have all been seen.
 """
 import json, sys
 from datetime import date, timedelta, datetime, timezone
@@ -28,6 +30,9 @@ def main():
     data = json.load(open("exhibitions.json"))
     try: adds = json.load(open("additions.json"))
     except FileNotFoundError: adds = []
+    try: seen = set(json.load(open("seen.json")))
+    except FileNotFoundError: seen = set()
+    is_seen = lambda i: i in seen or (i.startswith("add-") and i[4:] in seen)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     L = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Exhibition Countdown//EN","CALSCALE:GREGORIAN",
          "X-WR-CALNAME:Exhibitions","X-WR-TIMEZONE:Europe/London","REFRESH-INTERVAL;VALUE=DURATION:PT12H","X-PUBLISHED-TTL:PT12H", *VTZ]
@@ -35,6 +40,7 @@ def main():
     hours = data.get("venue_hours", {})
     closed = {D(x) for x in data.get("closed_dates", [])}
     for e in data["exhibitions"] + adds:
+        if is_seen(e["id"]): continue
         a, b = D(e.get("start") or e["end"]), D(e["end"])
         titles[e["id"]] = e["title"]
         mid = a + timedelta((b - a).days // 2)
@@ -59,7 +65,9 @@ def main():
                   *( [f"URL:{e['url']}"] if e.get("url") else [] ),
                   "TRANSP:TRANSPARENT", *alarms, "END:VEVENT"]
     for s in data.get("members_hours", []):
-        d = D(s["date"]); names = " + ".join(titles.get(i, i) for i in s["exhibitions"])
+        ids = [i for i in s["exhibitions"] if not is_seen(i)]
+        if not ids: continue
+        d = D(s["date"]); names = " + ".join(titles.get(i, i) for i in ids)
         L += ["BEGIN:VEVENT", f"UID:mh-{s['venue'].split()[-1].lower()}-{d:%Y%m%d}@exhibition-countdown", f"DTSTAMP:{stamp}",
               f"DTSTART;TZID=Europe/London:{d:%Y%m%d}T{s['start'].replace(':','')}00",
               f"DTEND;TZID=Europe/London:{d:%Y%m%d}T{s['end'].replace(':','')}00",
@@ -70,7 +78,7 @@ def main():
     L.append("END:VCALENDAR")
     out = "\r\n".join(L) + "\r\n"
     open("tate.ics", "w", newline="").write(out)
-    print(f"tate.ics: {len(data['exhibitions'])} Tate + {len(adds)} added exhibitions, {len(data.get('members_hours', []))} Members Hours sessions")
+    print(f"tate.ics: {len(seen)} seen skipped; {len(data['exhibitions'])} Tate + {len(adds)} added exhibitions, {len(data.get('members_hours', []))} Members Hours sessions")
 
 if __name__ == "__main__":
     main()
