@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "scope": "Paid exhibitions at Tate Modern and Tate Britain only; free displays and commissions excluded.",
   "exhibitions": [
     {
@@ -92,16 +92,6 @@
     }
   ],
   "members_hours": [
-    {
-      "date": "2026-12-27",
-      "start": "09:00",
-      "end": "10:00",
-      "venue": "Tate Modern",
-      "exhibitions": [
-        "tm-frida",
-        "tm-light"
-      ]
-    },
     {
       "date": "2027-01-02",
       "start": "09:00",
@@ -581,6 +571,9 @@
   "closed_dates": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2027-12-24",
+    "2027-12-25",
+    "2027-12-26"
   ]
 }
